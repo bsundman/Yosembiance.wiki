@@ -6,7 +6,7 @@
 [noobslabs](http://www.noobslab.com/2016/01/yosembiance-smooth-and-sleek-theme.html) offers an Ubuntu [ppa](https://launchpad.net/~noobslab/+archive/ubuntu/themes/+index?batch=75&memo=75&start=75) that allows you to install and keep the theme up to date.
 
 #####To install the theme, run the following commands in bash/terminal:
-Open terminal with `Ctrl + Alt + T` key-combination or however you prefer
+Open terminal with `Ctrl + Alt + T` key-combination or however you prefer, then
 
     $ sudo add-apt-repository ppa:noobslab/themes
     $ sudo apt-get update
